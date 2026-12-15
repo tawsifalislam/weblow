@@ -1107,6 +1107,23 @@
       html[lang="bn"] #contact p, html[lang="bn"] footer p, html[lang="bn"] footer a, html[lang="bn"] footer li, html[lang="bn"] footer span, html[lang="bn"] footer div {
         font-family: "Noto Serif Bengali", serif !important;
       }
+
+      /* Button click micro-interactions (2026-12-15) */
+      button, .btn, .arch-btn, .arch-talk-btn, .work-link, .price-card a, .contact-actions a {
+        transition: transform .18s cubic-bezier(.22,1,.36,1), box-shadow .18s ease, filter .18s ease;
+        -webkit-tap-highlight-color: transparent;
+      }
+      button:hover, .btn:hover, .arch-btn:hover, .arch-talk-btn:hover, .work-link:hover {
+        transform: translateY(-2px);
+        filter: brightness(1.05);
+      }
+      button:active, .btn:active, .arch-btn:active, .arch-talk-btn:active, .work-link:active,
+      .price-card a:active, .contact-actions a:active {
+        transform: translateY(0) scale(.96);
+        filter: brightness(.97);
+      }
+      .lang-toggle:active { transform: scale(.95); }
+      .lang-toggle:hover { transform: none; }
 </style>
   <style>
       .lang-toggle{position:relative;display:inline-flex;align-items:center;justify-content:space-between;width:66px;height:28px;border:1.5px solid #00393A;background:#e8f4f2;color:#00393A;border-radius:999px;padding:0 9px;font:700 11px "Plus Jakarta Sans","Hind Siliguri",sans-serif;cursor:pointer;flex:none}
