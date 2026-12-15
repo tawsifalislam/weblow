@@ -1101,10 +1101,12 @@
       }
     </style>
   <style>
-      .lang-toggle{display:inline-flex;align-items:center;gap:6px;border:1.5px solid #00393A;background:#fff;color:#00393A;border-radius:999px;padding:7px 13px;font:700 13px "Plus Jakarta Sans","Hind Siliguri",sans-serif;cursor:pointer;flex:none}
-      .lang-toggle [data-lang-opt]{opacity:.45;transition:opacity .2s}
-      .lang-toggle [data-lang-opt].on{opacity:1;color:#0a7c6e}
-      .lang-toggle .lang-sep{opacity:.3}
+      .lang-toggle{position:relative;display:inline-flex;align-items:center;justify-content:space-between;width:66px;height:28px;border:1.5px solid #00393A;background:#e8f4f2;color:#00393A;border-radius:999px;padding:0 9px;font:700 11px "Plus Jakarta Sans","Hind Siliguri",sans-serif;cursor:pointer;flex:none}
+      .lang-toggle .lang-knob{position:absolute;top:2px;left:2px;width:30px;height:21px;border-radius:999px;background:#26DBC8;transition:transform .35s cubic-bezier(.22,1,.36,1);z-index:0}
+      .lang-toggle:has([data-lang-opt="bn"].on) .lang-knob{transform:translateX(30px)}
+      .lang-toggle [data-lang-opt]{position:relative;z-index:1;opacity:.5;transition:opacity .25s}
+      .lang-toggle [data-lang-opt].on{opacity:1;color:#00393A}
+      .lang-toggle .lang-sep{display:none}
       html[lang="bn"] body{font-family:"Hind Siliguri","Plus Jakarta Sans",sans-serif}
     </style>
   </head>
@@ -1121,7 +1123,7 @@
           <a href="#contact">Contact</a>
         </nav>
         <div class="head-actions">
-          <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language / ভাষা বদলান"><span data-lang-opt="en" class="on">EN</span><span class="lang-sep">|</span><span data-lang-opt="bn">বাংলা</span></button>
+          <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language / ভাষা বদলান"><span class="lang-knob" aria-hidden="true"></span><span data-lang-opt="en" class="on">EN</span><span class="lang-sep">|</span><span data-lang-opt="bn">বাংলা</span></button>
           
           <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="headMenu"><span></span><span></span><span></span></button>
         </div>
