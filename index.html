@@ -1133,6 +1133,10 @@
       .lang-toggle:has([data-lang-opt="bn"].on) .lang-knob{transform:translateX(26px)}
       .lang-toggle [data-lang-opt]{opacity:.55;transform:scale(.85);transition:opacity .25s,transform .25s}
       .lang-toggle [data-lang-opt].on{opacity:0;transform:scale(.6)}
+
+      /* Footer links one per line (2026-12-15) */
+      .foot-links{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+      .foot-links a{display:block}
 </style>
   <style>
       .lang-toggle{position:relative;display:inline-flex;align-items:center;justify-content:space-between;width:66px;height:28px;border:1.5px solid #00393A;background:#e8f4f2;color:#00393A;border-radius:999px;padding:0 9px;font:700 11px "Plus Jakarta Sans","Hind Siliguri",sans-serif;cursor:pointer;flex:none}
