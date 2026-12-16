@@ -1,0 +1,15 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/hisab", "destination": "/#hisab", "permanent": false },
+    { "source": "/work", "destination": "/#work", "permanent": false },
+    { "source": "/projects", "destination": "/#work", "permanent": false },
+    { "source": "/pricing", "destination": "/#pricing", "permanent": false },
+    { "source": "/services", "destination": "/#services", "permanent": false },
+    { "source": "/about", "destination": "/#about", "permanent": false },
+    { "source": "/contact", "destination": "/#contact", "permanent": false },
+    { "source": "/journey", "destination": "/#journey", "permanent": false },
+    { "source": "/methods", "destination": "/#methods", "permanent": false },
+    { "source": "/how", "destination": "/#how", "permanent": false }
+  ]
+}
